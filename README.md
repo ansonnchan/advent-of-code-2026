@@ -23,9 +23,10 @@ Every day uses the same layout:
 
 ```text
 dayXX/
-├── README.md    # Puzzle statement, notes, and answers
+├── README.md    # Puzzle statement
 ├── example.txt  # Example input from the puzzle statement
-└── input.txt    # Your personal puzzle input (ignored by Git)
+├── input.txt    # Your personal puzzle input (ignored by Git)
+└── solution.py  # Your solution
 ```
 
-Keep each day's solution in the same folder. Add language-specific source and test files when you start solving that day.
+Keep the problem, data, and solution separate so each file has one clear purpose.

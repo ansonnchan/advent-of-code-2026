@@ -50,12 +50,4 @@ In this list, the three most common IDs are *`76`*, *`57`*, and *`43`*. Surely, 
 
 Analyze your list of IDs. **What do you get if you multiply together the three IDs which appear most often?**
 
-## Input
-
-[Get your puzzle input](https://adventofcode.com/2026/day/1/input), then save it locally as `input.txt` in this folder. It is ignored by Git.
-
-The example from the problem statement is saved as `example.txt`.
-
-## Work
-
-Add your solution and notes here.
+To begin, [get your puzzle input](https://adventofcode.com/2026/day/1/input).
