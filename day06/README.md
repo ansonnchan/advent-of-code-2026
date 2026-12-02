@@ -1,4 +1,4 @@
-# Day 9
+# Day 06
 
 ## Puzzle notes
 

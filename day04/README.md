@@ -1,8 +1,8 @@
-# Day 1: Dusty Shed
+# Day 04
 
 ## Puzzle notes
 
-The input is a list of container IDs, one per line. Find the three IDs that occur most often, then multiply those three IDs together.
+Add the puzzle summary or prompt link here when the puzzle is released.
 
 ## Input
 

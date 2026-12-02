@@ -1,4 +1,4 @@
-# Day 7
+# Day 07
 
 ## Puzzle notes
 

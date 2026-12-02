@@ -1,4 +1,4 @@
-# Day 8
+# Day 03
 
 ## Puzzle notes
 
