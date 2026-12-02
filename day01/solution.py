@@ -1,27 +1,46 @@
-"""Advent of Code 2026 — Day 01 solution."""
-
-# Part One 
-
-"""
-So clearly the goal here is to find the top three most frequent
-
-- use a counter 
-"""
-
 from collections import Counter
-from pathlib import Path 
+from pathlib import Path
 
-input_path = Path(__file__).with_name("input.txt") #our input
-ids = [int(line) for line in input_path.read_text().splitlines() if line]
 
-counts = Counter(ids)
+def multiply_ids(id_counts):
+    answer = 1
 
-three_most_common = counts.most_common(3)
+    for value, frequency in id_counts:
+        answer *= value
 
-print(three_most_common) #gives us [(a,b), (c,d), (e,f)] where a,c,e are the values, and b,d,f are frequencies
+    return answer
 
-answer = 1 
-for value, frequency in three_most_common:
-    answer *= value
 
-print(answer)
+def part_one(ids):
+    """Multiply the three most common IDs."""
+    counts = Counter(ids)
+    three_most_common = counts.most_common(3)
+
+    print(three_most_common)
+
+    return multiply_ids(three_most_common)
+
+
+def part_two(ids):
+    """Multiply the three least common IDs."""
+    counts = Counter(ids)
+
+    # most_common() returns highest to lowest, so take the last three.
+    three_least_common = counts.most_common()[-3:]
+
+    print(three_least_common)
+
+    return multiply_ids(three_least_common)
+
+
+if __name__ == "__main__":
+    input_path = Path(__file__).with_name("input.txt")
+
+    ids = [
+        int(line)
+        for line in input_path.read_text().splitlines()
+        if line
+    ]
+
+    print("Part One:", part_one(ids))
+    print("Part Two:", part_two(ids))
