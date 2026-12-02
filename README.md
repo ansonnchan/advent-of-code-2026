@@ -24,7 +24,6 @@ Every day uses the same layout:
 ```text
 dayXX/
 ├── README.md    # Puzzle statement
-├── example.txt  # Example input from the puzzle statement
 ├── input.txt    # Your personal puzzle input (ignored by Git)
 └── solution.py  # Your solution
 ```
