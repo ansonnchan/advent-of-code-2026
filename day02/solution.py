@@ -25,8 +25,6 @@ def part_one(instructions: str) -> int:
     return total_distance
 
 
-
-
 if __name__ == "__main__":
     input_path = Path(__file__).with_name("input.txt")
 
