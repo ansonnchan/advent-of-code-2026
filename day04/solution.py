@@ -31,8 +31,14 @@ def minimum_instructions(barcode: str) -> int:
 def part_one(barcodes: list[str]) -> int:
     return sum(minimum_instructions(barcode) for barcode in barcodes)
 
+def part_two(barcode: str) -> int:
+    return minimum_instructions(barcode)
+
 if __name__ == "__main__":
     input_path = Path(__file__).with_name("input.txt")
     barcodes = input_path.read_text().splitlines()
 
+    barcode = "".join(barcodes)
+
     print("Part One:", part_one(barcodes))
+    print("Part Two:", part_two(barcode))
