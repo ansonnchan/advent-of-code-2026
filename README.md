@@ -6,7 +6,7 @@ Workspace for Advent of Code 2026. Each day's notes and work live in its own fol
 
 - [Day 01](./day01/README.md) — Dusty Shed
 - [Day 02](./day02/README.md) - Fulminating Farmland 
-- [Day 03](./day03/README.md)
+- [Day 03](./day03/README.md) — Foggy Forest
 - [Day 04](./day04/README.md)
 - [Day 05](./day05/README.md)
 - [Day 06](./day06/README.md)
